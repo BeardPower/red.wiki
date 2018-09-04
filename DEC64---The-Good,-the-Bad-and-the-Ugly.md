@@ -1,4 +1,4 @@
-# DEC64 - The Good, the Bad and the ugly
+# DEC64 - The Good, the Bad and the Ugly
 
 Financial data relies on correct numbers and arithmetic. The issue with current data-types like float, is that float arithmetic does not give us reliable and unaltered results which we need for the financial sector. Therefore we needed to come up with a solution which offers such prerequisite. There are a number of systems which are good candidates and we decided to implement DEC64 as a Proof of Concept for a money! data-type in Red. Because of the current limitations of Red / Red/System, the implementation is not DEC64, but DEC32 (24-bit coefficient; 8-bit exponent).
 
