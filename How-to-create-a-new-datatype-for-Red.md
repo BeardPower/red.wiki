@@ -7,7 +7,7 @@ to be edited.
 
 # What are types in Red? #
 Red offers a plethora of data types for special purpose needs. These types
-range from basic types like _integer!_ and _float!_ to _color!_ to _time!_.
+range from basic types like _integer!_ and _float!_ to _time!_.
 Each of these types defines actions, which we can apply to them (add, subtract, sign) as well as can be used in combination with other types (adding a _float!_ value to a _time!_ value).
 
 # How are these types structured? #
