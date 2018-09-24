@@ -189,3 +189,5 @@ do/args %red.r "-r %environment/console/CLI/console.red"
 ```
 
 Have fun!
+
+The implementation of the skill!-type can be found in this link: [skill.reds](https://gist.github.com/BeardPower/6523871b6a60c8a3a4682b202c83ae5d)
