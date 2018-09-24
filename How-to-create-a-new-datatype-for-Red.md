@@ -7,7 +7,7 @@ to be edited.
 
 # What are types in Red? #
 Red offers a plethora of data types for special purpose needs. These types
-range from basic types like _integer!_ and _float!_ to _time!_.
+range from basic types like _integer!_ and _float!_ to more specific ones, like _time!_ or _image!_.
 Each of these types defines actions, which we can apply to them (add, subtract, sign) as well as can be used in combination with other types (adding a _float!_ value to a _time!_ value).
 
 # How are these types structured? #
@@ -44,12 +44,12 @@ To specify the type, we will open the following source file:
 
 On _line 17_ we can see the following statement:
 
-> #define red-value!    cell!%
+> #define red-value!    cell!
 
 The above line defines _red-value!_ to be a definition of a _cell_, which means, that _red-value!_ is consisting of the same fields as a _cell_ describe above.
 
 We can now use these fields to specify our data-type:
-(One important note: we need to pad each data-type needs to 128bit.)
+(One important note: we need to pad each data-type so it aligns with 128 bit boundary.)
 
 ```
 red-skill!: alias struct! [
