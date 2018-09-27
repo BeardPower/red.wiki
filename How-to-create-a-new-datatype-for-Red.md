@@ -182,7 +182,10 @@ Open the file `/red/build/includes.r` and add `skill.reds` to `/runtime/`:
 
 ## Compiling the runtime ##
 After we finished everything, its time to compile console with the new
-run-time. All we need to do is entering the following command into the REPL:
+run-time. All we need to do is entering the following command into the Rebol2 REPL:
+
+_(don't forget to open it from within the Repository's root directory, or you'll get 
+some random compilation errors)_
 ```
 do/args %red.r "-r %environment/console/CLI/console.red"
 ```
