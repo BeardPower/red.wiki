@@ -33,7 +33,7 @@ endif::[]
 :Atomic: https://atomicwallet.io/[Atomic]
 :Contract_Address: 0x76960Dccd5a1fe799F7c29bE9F19ceB4627aEb2f
 :Decimals: 18
-:Red_Wallet: https://www.red-lang.org/2018/10/red-wallet-alpha-2.html/[Red Wallet]
+:Red_Wallet: https://www.red-lang.org/2018/10/red-wallet-alpha-2.html[Red Wallet]
 :Changelly: https://changelly.com/[Changelly]
 :ShapeShift: https://changelly.com/[ShapeShift]
 :0X_Instant: https://0x.org/instant[0X Instant]
