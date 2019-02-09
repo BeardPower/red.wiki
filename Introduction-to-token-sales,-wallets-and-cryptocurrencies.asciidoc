@@ -450,6 +450,18 @@ Exodus is a stand-alone app based on Electron.
 
 === Resource comparison of the wallets
 .Resources
+[width="50%",cols="<,5*>",options="header"]
+|==========================
+|Wallet  |Memory|Disk|Files|LoC  |Depl.
+|Red*    |10.4  |1.3 |29   |9901 |1    
+|MEW     |219.3 |179 |904  |98041|70   
+|MyCrypto|219.3 |179 |1021 |8115 |118  
+|Atmic   |224.3	|476 |575  |96772|898  
+|==========================
+
+*Files: Includes its own USB driver
+
+.Resources
 [caption="Figure 1: "]
 image::https://raw.githubusercontent.com/BeardPower/images/master/wallet_charts.png[]
 
